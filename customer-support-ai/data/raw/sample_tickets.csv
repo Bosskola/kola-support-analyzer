@@ -1,0 +1,319 @@
+ticket_id,customer_id,subject,description,status,priority,created_at,updated_at,resolved_at,category,assigned_agent,response_time_hours,resolution_time_hours,customer_satisfaction,tags
+TKT-000012,CUS-00003,Question about Performance degradation: large dataset queries,"Regarding the large dataset queries issue 
+
+Here are the details: I was trying to large dataset queries when the issue occurred.",Closed,Medium,2026-01-13T22:13:41.058772,2026-01-15T05:57:53.851729,2026-01-14T18:25:50.717353,Performance Issues,Sarah Johnson,13.58,29.94,3.7,"performance-issues,neutral"
+TKT-000023,CUS-00023,Need help: Vulnerability report: data export,"Best customer service ever! the data export issue 
+
+Here are the details: I was trying to data export when the issue occurred.",Closed,Medium,2026-01-14T10:07:52.058772,2026-01-16T02:38:05.616962,2026-01-15T09:49:47.519242,Security Concerns,Ashley Robinson,17.65,21.59,4.9,"security-concerns,very-positive"
+TKT-000048,CUS-00020,Small question: Bug report: printing documents,"I'm disappointed with the printing documents issue 
+
+Here are the details: I was trying to printing documents when the issue occurred. Error code: ERR_NULL Browser: Firefox",Resolved,Low,2026-01-14T12:15:29.058772,2026-01-14T18:25:28.596835,2026-01-17T20:33:59.651871,Technical Issue,Daniel Lewis,61.17,62.76,3.0,"technical-issue,negative"
+TKT-000050,CUS-00015,Suggestion: Page not loading properly when saving changes,"Good job on the saving changes issue 
+
+Here are the details: I was trying to saving changes when the issue occurred. Error code: ERR_SYNC Browser: Chrome",Closed,Low,2026-01-14T23:40:05.058772,2026-01-16T13:56:36.917725,2026-01-16T21:05:04.453758,Technical Issue,Mike Chen,30.06,50.67,4.3,"technical-issue,positive"
+TKT-000033,CUS-00010,Issue: Could you add dark mode,"Not happy about the dark mode issue 
+
+Here are the details: I was trying to dark mode when the issue occurred.",Resolved,Medium,2026-01-15T01:24:11.058772,2026-01-15T16:51:38.977466,2026-01-16T06:45:36.708434,Feature Request,Christopher Harris,18.58,38.54,2.9,"feature-request,negative"
+TKT-000068,CUS-00015,Problem with API integration problem with Google Workspace,"Satisfied with the Google Workspace issue 
+
+Here are the details: I was trying to Google Workspace when the issue occurred.",Closed,Medium,2026-01-15T06:27:51.058772,2026-01-16T00:45:39.903066,2026-01-16T13:55:02.246691,Integration Issues,Ashley Robinson,15.57,25.77,4.2,"integration-issues,positive"
+TKT-000070,CUS-00015,Need help: How do I feature availability,"About the feature availability issue 
+
+Here are the details: I was trying to feature availability when the issue occurred.",Closed,Medium,2026-01-15T12:43:20.058772,2026-01-16T16:22:57.852152,2026-01-16T19:48:05.113089,General Inquiry,William Lee,10.56,15.09,3.8,"general-inquiry,neutral"
+TKT-000084,CUS-00008,Need help: Request for advanced filtering,"I am extremely frustrated with the advanced filtering issue 
+
+Here are the details: I was trying to advanced filtering when the issue occurred.",Closed,Medium,2026-01-15T22:31:15.058772,2026-01-17T18:11:37.992190,2026-01-17T02:35:08.860874,Feature Request,Mike Chen,23.43,39.44,1.5,"feature-request,very-negative"
+TKT-000055,CUS-00020,Problem with Bug report: importing records,"Outstanding service! the importing records issue 
+
+Here are the details: I was trying to importing records when the issue occurred. Error code: ERR_500 Browser: Chrome",Closed,Medium,2026-01-16T03:12:02.058772,2026-01-17T20:43:11.073075,2026-01-16T19:33:36.322484,Technical Issue,William Lee,10.07,20.94,5.0,"technical-issue,very-positive"
+TKT-000003,CUS-00027,Minor issue: Request for mobile app improvements,"Great service! the mobile app improvements issue 
+
+Here are the details: I was trying to mobile app improvements when the issue occurred.",Closed,Low,2026-01-16T04:32:50.058772,2026-01-17T01:41:01.062350,2026-01-18T03:14:08.273871,Feature Request,William Lee,34.21,44.39,4.3,"feature-request,positive"
+TKT-000052,CUS-00018,Problem with Can you explain pricing plans,"Need help with the pricing plans issue 
+
+Here are the details: I was trying to pricing plans when the issue occurred.",Open,Medium,2026-01-16T09:15:28.058772,2026-01-17T06:25:33.878693,,General Inquiry,Maria Garcia,16.12,,,"general-inquiry,neutral"
+TKT-000099,CUS-00008,Cannot access: Profile update needed: my account,"Looking into the my account issue 
+
+Here are the details: I was trying to my account when the issue occurred. Account type: Guest Last successful login: 2026-01-15 
+
+This is affecting our entire team and we need immediate assistance!",Resolved,Critical,2026-01-16T18:33:48.058772,2026-01-17T00:35:35.238507,2026-01-17T02:23:32.298540,Account Management,Mike Chen,0.51,13.57,3.7,"account-management,neutral"
+TKT-000011,CUS-00006,Issue: Need refund for migration,"This doesn't work properly the migration issue 
+
+Here are the details: I was trying to migration when the issue occurred. Amount in question: $199.99 Payment method: Credit Card",Resolved,Medium,2026-01-16T19:12:29.058772,2026-01-17T17:41:51.456451,2026-01-18T11:02:42.260776,Billing & Payments,Ashley Robinson,17.34,35.63,2.3,"billing-&-payments,negative"
+TKT-000061,CUS-00023,Question about Import failed from Jira,"the Jira issue 
+
+Here are the details: I was trying to Jira when the issue occurred.",Resolved,Medium,2026-01-17T14:04:47.058772,2026-01-18T04:58:55.082372,2026-01-18T09:00:54.127136,Integration Issues,Jessica Clark,13.79,17.12,3.2,"integration-issues,neutral"
+TKT-000041,CUS-00008,Small question: Suspicious activity on password reset,"Good job on the password reset issue 
+
+Here are the details: I was trying to password reset when the issue occurred.",Closed,Low,2026-01-17T20:40:28.058772,2026-01-18T01:23:09.503704,2026-01-19T08:36:46.226131,Security Concerns,Daniel Lewis,26.69,36.49,4.4,"security-concerns,positive"
+TKT-000079,CUS-00005,Issue: Report security issue: permission changes,"Amazing team! the permission changes issue 
+
+Here are the details: I was trying to permission changes when the issue occurred.",Closed,Medium,2026-01-18T04:01:01.058772,2026-01-18T19:59:16.340146,2026-01-19T06:04:25.146242,Security Concerns,Jennifer Martinez,8.64,32.43,5.0,"security-concerns,very-positive"
+TKT-000077,CUS-00005,Issue: Performance issue: submitting forms,"Regarding the submitting forms issue 
+
+Here are the details: I was trying to submitting forms when the issue occurred. Error code: ERR_AUTH Browser: Safari",Closed,Medium,2026-01-18T04:10:07.058772,2026-01-18T21:45:16.907806,2026-01-20T01:19:22.361797,Technical Issue,Sarah Johnson,23.94,31.41,3.5,"technical-issue,neutral"
+TKT-000064,CUS-00030,Question about Subscription renewal issue: enterprise license,"Great service! the enterprise license issue 
+
+Here are the details: I was trying to enterprise license when the issue occurred. Amount in question: $99.99 Payment method: Credit Card",Open,Medium,2026-01-18T10:54:02.058772,2026-01-19T02:52:43.539698,,Billing & Payments,Mike Chen,15.22,,,"billing-&-payments,positive"
+TKT-000015,CUS-00022,Low priority: Can you explain best practices,"Great service! the best practices issue 
+
+Here are the details: I was trying to best practices when the issue occurred.",Closed,Low,2026-01-18T11:08:17.058772,2026-01-20T04:44:56.692373,2026-01-21T06:36:17.473802,General Inquiry,Jessica Clark,62.39,69.1,4.5,"general-inquiry,positive"
+TKT-000027,CUS-00016,Suggestion: Account security: API key usage,"Regarding the API key usage issue 
+
+Here are the details: I was trying to API key usage when the issue occurred.",Closed,Low,2026-01-18T14:20:12.058772,2026-01-20T11:15:50.080633,2026-01-21T18:30:29.600436,Security Concerns,Lisa Anderson,62.79,84.07,3.6,"security-concerns,neutral"
+TKT-000016,CUS-00006,Suggestion: Security question: suspicious emails,"Appreciate the help with the suspicious emails issue 
+
+Here are the details: I was trying to suspicious emails when the issue occurred.",Closed,Low,2026-01-18T17:18:55.058772,2026-01-20T02:15:09.524399,2026-01-19T23:53:35.419562,Security Concerns,Daniel Lewis,25.14,38.47,4.2,"security-concerns,positive"
+TKT-000005,CUS-00011,Issue: Third-party integration: Shopify,"Need help with the Shopify issue 
+
+Here are the details: I was trying to Shopify when the issue occurred.",Resolved,Medium,2026-01-18T21:20:33.058772,2026-01-20T02:29:34.482463,2026-01-20T01:07:26.212267,Integration Issues,Robert Taylor,12.78,14.22,4.0,"integration-issues,neutral"
+TKT-000089,CUS-00019,FYI: System not responding when printing documents,"Amazing team! the printing documents issue 
+
+Here are the details: I was trying to printing documents when the issue occurred. Error code: ERR_TIMEOUT Browser: Safari",Closed,Low,2026-01-18T22:06:27.058772,2026-01-19T20:50:21.468103,2026-01-21T20:45:45.438982,Technical Issue,Jessica Clark,58.41,66.5,4.5,"technical-issue,very-positive"
+TKT-000017,CUS-00001,Important: Third-party integration: Salesforce,"Best customer service ever! the Salesforce issue 
+
+Here are the details: I was trying to Salesforce when the issue occurred. 
+
+We have a deadline and need this resolved quickly.",Closed,High,2026-01-19T01:45:28.058772,2026-01-20T16:39:49.697925,2026-01-19T20:53:30.461423,Integration Issues,Amanda White,6.37,23.92,4.8,"integration-issues,very-positive"
+TKT-000044,CUS-00022,Minor issue: Subscription renewal issue: enterprise license,"Need help with the enterprise license issue 
+
+Here are the details: I was trying to enterprise license when the issue occurred. Amount in question: $49.99 Payment method: Bank Transfer",Closed,Low,2026-01-20T02:44:03.058772,2026-01-21T02:22:51.711587,2026-01-22T04:17:47.802312,Billing & Payments,Jessica Clark,43.94,51.73,3.8,"billing-&-payments,neutral"
+TKT-000004,CUS-00008,Customer impact: Performance degradation: report generation,"Worst service ever! the report generation issue 
+
+Here are the details: I was trying to report generation when the issue occurred. 
+
+We have a deadline and need this resolved quickly.",Resolved,High,2026-01-20T04:32:35.058772,2026-01-21T06:46:50.438677,2026-01-21T08:59:12.564339,Performance Issues,Lisa Anderson,4.53,23.21,2.0,"performance-issues,very-negative"
+TKT-000075,CUS-00021,Escalation needed: Account verification for domain verification,"the domain verification issue 
+
+Here are the details: I was trying to domain verification when the issue occurred. Account type: Admin Last successful login: 2026-01-18 
+
+We have a deadline and need this resolved quickly.",Closed,High,2026-01-21T15:51:00.058772,2026-01-22T07:02:54.382684,2026-01-22T16:20:19.664698,Account Management,James Wilson,5.85,25.36,3.9,"account-management,neutral"
+TKT-000094,CUS-00029,Question about Privacy concern about data export,"I will be reporting this to management! the data export issue 
+
+Here are the details: I was trying to data export when the issue occurred.",Resolved,Medium,2026-01-21T23:25:11.058772,2026-01-23T02:51:06.761442,2026-01-23T01:35:25.096343,Security Concerns,Jennifer Martinez,12.8,26.62,1.8,"security-concerns,very-negative"
+TKT-000030,CUS-00025,Question about Wishlist item: calendar integration,"About the calendar integration issue 
+
+Here are the details: I was trying to calendar integration when the issue occurred.",Resolved,Medium,2026-01-22T11:05:24.058772,2026-01-24T04:54:27.693349,2026-01-23T07:46:55.611407,Feature Request,Robert Taylor,12.74,16.1,3.6,"feature-request,neutral"
+TKT-000100,CUS-00008,Just wondering: Export issue to Slack,"Still having issues with the Slack issue 
+
+Here are the details: I was trying to Slack when the issue occurred.",Resolved,Low,2026-01-22T18:59:31.058772,2026-01-23T21:58:08.142340,2026-01-25T05:26:10.216740,Integration Issues,Sarah Johnson,38.4,54.04,2.9,"integration-issues,negative"
+TKT-000018,CUS-00024,Problem with Wondering if best practices,"Highly recommend! the best practices issue 
+
+Here are the details: I was trying to best practices when the issue occurred.",Closed,Medium,2026-01-23T00:56:15.058772,2026-01-24T13:05:59.426351,2026-01-24T00:08:08.554255,General Inquiry,Emily Davis,12.81,27.96,4.7,"general-inquiry,very-positive"
+TKT-000020,CUS-00008,EMERGENCY: Permission issue with security preferences,"Still having issues with the security preferences issue 
+
+Here are the details: I was trying to security preferences when the issue occurred. Account type: Guest Last successful login: 2025-12-25 
+
+This is affecting our entire team and we need immediate assistance!",Open,Critical,2026-01-23T03:22:41.058772,2026-01-24T18:10:16.446436,,Account Management,Christopher Harris,1.44,,,"account-management,negative"
+TKT-000072,CUS-00016,Important: Payment failed for order enterprise license,"I will be reporting this to management! the enterprise license issue 
+
+Here are the details: I was trying to enterprise license when the issue occurred. Amount in question: $499.99 Payment method: PayPal 
+
+We have a deadline and need this resolved quickly.",Pending,High,2026-01-23T04:35:58.058772,2026-01-24T18:44:49.180661,,Billing & Payments,Sarah Johnson,5.3,,,"billing-&-payments,very-negative"
+TKT-000008,CUS-00016,Small question: Account verification for role changes,"Well done on the role changes issue 
+
+Here are the details: I was trying to role changes when the issue occurred. Account type: Guest Last successful login: 2026-01-16",Resolved,Low,2026-01-23T20:58:44.058772,2026-01-25T14:28:39.051923,2026-01-26T13:34:48.214838,Account Management,James Wilson,43.73,49.14,4.2,"account-management,positive"
+TKT-000046,CUS-00020,Subscription renewal issue: support plan,"Regarding the support plan issue 
+
+Here are the details: I was trying to support plan when the issue occurred. Amount in question: $9.99 Payment method: Credit Card",Closed,Medium,2026-01-24T05:17:11.058772,2026-01-25T16:26:11.635046,2026-01-24T18:57:42.301126,Billing & Payments,Ashley Robinson,9.56,20.1,3.7,"billing-&-payments,neutral"
+TKT-000025,CUS-00012,Small question: Incorrect charge on invoice #extra users,"the extra users issue 
+
+Here are the details: I was trying to extra users when the issue occurred. Amount in question: $199.99 Payment method: Credit Card",Closed,Low,2026-01-24T08:36:45.058772,2026-01-26T00:07:10.817465,2026-01-27T17:48:02.286039,Billing & Payments,Lisa Anderson,69.49,72.98,3.6,"billing-&-payments,neutral"
+TKT-000032,CUS-00020,Problem with Phishing attempt reported: data export,"Need help with the data export issue 
+
+Here are the details: I was trying to data export when the issue occurred.",Resolved,Medium,2026-01-24T10:19:10.058772,2026-01-25T06:31:11.232066,2026-01-25T11:56:24.041370,Security Concerns,Christopher Harris,19.84,34.5,3.2,"security-concerns,neutral"
+TKT-000039,CUS-00007,Need help: Security alert: permission changes,"Good job on the permission changes issue 
+
+Here are the details: I was trying to permission changes when the issue occurred.",Resolved,Medium,2026-01-25T01:36:13.058772,2026-01-26T19:41:26.070062,2026-01-26T17:24:52.878600,Security Concerns,Robert Taylor,23.81,27.11,4.3,"security-concerns,positive"
+TKT-000022,CUS-00016,Problem with Connection error: Zapier,"Appreciate the help with the Zapier issue 
+
+Here are the details: I was trying to Zapier when the issue occurred.",Resolved,Medium,2026-01-25T02:06:59.058772,2026-01-25T22:51:47.341979,2026-01-25T17:02:39.180746,Integration Issues,Ashley Robinson,10.41,29.12,4.2,"integration-issues,positive"
+TKT-000042,CUS-00022,Suggestion: Response time issue: real-time sync,"Not happy about the real-time sync issue 
+
+Here are the details: I was trying to real-time sync when the issue occurred.",Resolved,Low,2026-01-25T03:57:43.058772,2026-01-25T16:42:59.678342,2026-01-27T07:20:24.136407,Performance Issues,Daniel Lewis,37.81,45.76,2.3,"performance-issues,negative"
+TKT-000087,CUS-00001,Question about Privacy concern about account activity,"Good job on the account activity issue 
+
+Here are the details: I was trying to account activity when the issue occurred.",Closed,Medium,2026-01-26T03:12:42.058772,2026-01-26T18:49:39.527639,2026-01-27T09:19:24.949494,Security Concerns,Mike Chen,13.75,29.44,4.4,"security-concerns,positive"
+TKT-000014,CUS-00021,Minor issue: Account settings question: organization settings,"the organization settings issue 
+
+Here are the details: I was trying to organization settings when the issue occurred. Account type: Admin Last successful login: 2025-12-28",Closed,Low,2026-01-26T04:34:30.058772,2026-01-27T23:49:28.107272,2026-01-28T12:00:19.658906,Account Management,James Wilson,41.72,58.41,3.9,"account-management,neutral"
+TKT-000086,CUS-00015,Low priority: Could you add mobile app improvements,"Regarding the mobile app improvements issue 
+
+Here are the details: I was trying to mobile app improvements when the issue occurred.",Closed,Low,2026-01-26T17:15:11.058772,2026-01-27T00:51:42.588129,2026-01-29T07:04:01.330369,Feature Request,David Brown,56.37,78.9,3.1,"feature-request,neutral"
+TKT-000001,CUS-00011,Need help: Need to reset password for admin access,"Thank you for the admin access issue 
+
+Here are the details: I was trying to admin access when the issue occurred. Account type: Viewer Last successful login: 2025-12-29",Closed,Medium,2026-01-26T23:07:06.058772,2026-01-27T09:09:21.288243,2026-01-27T11:41:04.410569,Account Management,Mike Chen,8.7,10.75,4.4,"account-management,positive"
+TKT-000034,CUS-00030,Escalation needed: CPU spike during real-time sync,"Need help with the real-time sync issue 
+
+Here are the details: I was trying to real-time sync when the issue occurred. 
+
+We have a deadline and need this resolved quickly.",Resolved,High,2026-01-27T11:37:50.058772,2026-01-27T13:36:20.189964,2026-01-27T22:31:35.829875,Performance Issues,Jessica Clark,2.48,18.95,3.7,"performance-issues,neutral"
+TKT-000002,CUS-00008,Suggestion: Credit not applied for storage upgrade,"Good job on the storage upgrade issue 
+
+Here are the details: I was trying to storage upgrade when the issue occurred. Amount in question: $49.99 Payment method: Credit Card",Closed,Low,2026-01-27T12:32:11.058772,2026-01-28T21:52:48.062139,2026-01-31T01:24:02.301427,Billing & Payments,James Wilson,68.96,85.71,4.1,"billing-&-payments,positive"
+TKT-000080,CUS-00024,Problem with Looking for documentation on best practices,"Question about the best practices issue 
+
+Here are the details: I was trying to best practices when the issue occurred.",Open,Medium,2026-01-28T00:00:29.058772,2026-01-28T11:42:09.372493,,General Inquiry,Sarah Johnson,18.78,,,"general-inquiry,neutral"
+TKT-000013,CUS-00018,Low priority: Need refund for annual plan,"This doesn't work properly the annual plan issue 
+
+Here are the details: I was trying to annual plan when the issue occurred. Amount in question: $19.99 Payment method: PayPal",Closed,Low,2026-01-28T00:10:35.058772,2026-01-28T03:14:54.538868,2026-01-31T05:47:35.743743,Billing & Payments,David Brown,57.0,75.74,2.9,"billing-&-payments,negative"
+TKT-000007,CUS-00007,Suggestion: Account security: IP address access,"the IP address access issue 
+
+Here are the details: I was trying to IP address access when the issue occurred.",Resolved,Low,2026-01-28T14:33:02.058772,2026-01-28T18:52:51.122373,2026-01-31T07:40:22.539320,Security Concerns,James Wilson,50.59,57.99,3.2,"security-concerns,neutral"
+TKT-000026,CUS-00001,Issue: Suspicious activity on encryption settings,"Thank you for the encryption settings issue 
+
+Here are the details: I was trying to encryption settings when the issue occurred.",Open,Medium,2026-01-28T14:49:53.058772,2026-01-30T07:45:41.254860,,Security Concerns,Daniel Lewis,18.95,,,"security-concerns,positive"
+TKT-000082,CUS-00013,Problem with User management for domain verification,"Need help with the domain verification issue 
+
+Here are the details: I was trying to domain verification when the issue occurred. Account type: Guest Last successful login: 2026-01-21",Closed,Medium,2026-01-28T16:55:23.058772,2026-01-30T13:50:37.986634,2026-01-30T05:17:27.763005,Account Management,Christopher Harris,12.78,20.07,3.5,"account-management,neutral"
+TKT-000036,CUS-00003,Export issue to Shopify,"Highly recommend! the Shopify issue 
+
+Here are the details: I was trying to Shopify when the issue occurred.",Closed,Medium,2026-01-28T17:48:50.058772,2026-01-29T15:24:19.302058,2026-01-29T18:00:06.298741,Integration Issues,Christopher Harris,8.87,21.02,5.0,"integration-issues,very-positive"
+TKT-000058,CUS-00021,Question about Two-factor authentication issue: SSO setup,"the SSO setup issue 
+
+Here are the details: I was trying to SSO setup when the issue occurred. Account type: Viewer Last successful login: 2026-01-11",Open,Medium,2026-01-28T19:42:12.058772,2026-01-30T14:48:34.407504,,Account Management,Robert Taylor,8.6,,,"account-management,neutral"
+TKT-000096,CUS-00030,Low priority: Connection error: Slack,"This is a disaster! the Slack issue 
+
+Here are the details: I was trying to Slack when the issue occurred.",Closed,Low,2026-01-29T15:18:23.058772,2026-01-30T16:24:31.617344,2026-01-31T16:50:57.682103,Integration Issues,Robert Taylor,43.04,54.76,1.8,"integration-issues,very-negative"
+TKT-000065,CUS-00027,Customer impact: Permission issue with team member,"Still having issues with the team member issue 
+
+Here are the details: I was trying to team member when the issue occurred. Account type: Guest Last successful login: 2026-01-09 
+
+We have a deadline and need this resolved quickly.",Closed,High,2026-01-29T18:00:59.058772,2026-01-31T08:19:46.787954,2026-01-30T10:06:51.326954,Account Management,Robert Taylor,2.48,4.92,2.3,"account-management,negative"
+TKT-000045,CUS-00028,Question about Billing inquiry about support plan,"I will be reporting this to management! the support plan issue 
+
+Here are the details: I was trying to support plan when the issue occurred. Amount in question: $9.99 Payment method: PayPal",Closed,Medium,2026-01-29T22:00:24.058772,2026-01-31T16:33:56.594582,2026-01-31T05:44:49.551990,Billing & Payments,Maria Garcia,15.28,23.82,1.8,"billing-&-payments,very-negative"
+TKT-000049,CUS-00001,Issue: New feature needed: bulk export feature,"Unbelievable! the bulk export feature issue 
+
+Here are the details: I was trying to bulk export feature when the issue occurred.",Open,Medium,2026-01-30T20:45:27.058772,2026-02-01T04:43:33.458839,,Feature Request,Lisa Anderson,15.62,,,"feature-request,very-negative"
+TKT-000006,CUS-00030,Integration timeout: Slack,"I expected better the Slack issue 
+
+Here are the details: I was trying to Slack when the issue occurred.",Closed,Medium,2026-01-31T02:16:41.058772,2026-02-01T22:56:13.221788,2026-02-01T02:24:02.556751,Integration Issues,Jessica Clark,20.17,37.96,2.2,"integration-issues,negative"
+TKT-000088,CUS-00010,Question about Would love to see team collaboration tools,"Not happy about the team collaboration tools issue 
+
+Here are the details: I was trying to team collaboration tools when the issue occurred.",Resolved,Medium,2026-01-31T07:35:40.058772,2026-02-01T09:25:06.951365,2026-02-01T15:24:06.775578,Feature Request,David Brown,15.53,18.33,2.7,"feature-request,negative"
+TKT-000071,CUS-00015,Problem with Need help understanding API limits,"Unbelievable! the API limits issue 
+
+Here are the details: I was trying to API limits when the issue occurred.",Closed,Medium,2026-01-31T11:34:47.058772,2026-02-01T17:20:16.678096,2026-02-01T16:13:37.792279,General Inquiry,Christopher Harris,23.37,45.45,1.9,"general-inquiry,very-negative"
+TKT-000091,CUS-00029,Low priority: CPU spike during large dataset queries,"Highly recommend! the large dataset queries issue 
+
+Here are the details: I was trying to large dataset queries when the issue occurred.",Closed,Low,2026-02-01T00:59:45.058772,2026-02-01T16:01:08.076461,2026-02-03T06:31:32.583138,Performance Issues,Amanda White,29.69,47.23,4.5,"performance-issues,very-positive"
+TKT-000038,CUS-00005,Just wondering: Would love to see dark mode,"Question about the dark mode issue 
+
+Here are the details: I was trying to dark mode when the issue occurred.",Closed,Low,2026-02-01T02:17:06.058772,2026-02-01T21:00:49.999945,2026-02-02T20:06:26.356950,Feature Request,Ashley Robinson,24.12,32.52,3.5,"feature-request,neutral"
+TKT-000069,CUS-00015,FYI: Looking for documentation on support hours,"About the support hours issue 
+
+Here are the details: I was trying to support hours when the issue occurred.",Closed,Low,2026-02-01T05:50:55.058772,2026-02-02T02:52:33.898304,2026-02-04T06:40:48.846756,General Inquiry,Christopher Harris,52.92,64.13,3.7,"general-inquiry,neutral"
+TKT-000067,CUS-00021,Issue: Question about support hours,"I am extremely frustrated with the support hours issue 
+
+Here are the details: I was trying to support hours when the issue occurred.",Resolved,Medium,2026-02-01T06:07:27.058772,2026-02-01T13:27:44.115510,2026-02-02T09:00:10.068717,General Inquiry,Christopher Harris,13.32,32.17,1.8,"general-inquiry,very-negative"
+TKT-000095,CUS-00005,Problem with Suggestion for improvement: team collaboration tools,"the team collaboration tools issue 
+
+Here are the details: I was trying to team collaboration tools when the issue occurred.",Open,Medium,2026-02-01T07:54:57.058772,2026-02-02T07:26:50.558507,,Feature Request,Daniel Lewis,8.82,,,"feature-request,neutral"
+TKT-000090,CUS-00001,Minor issue: Integration timeout: Slack,"Well done on the Slack issue 
+
+Here are the details: I was trying to Slack when the issue occurred.",Closed,Low,2026-02-01T16:41:19.058772,2026-02-03T00:02:42.093194,2026-02-04T16:08:09.751721,Integration Issues,Jennifer Martinez,68.86,78.47,4.4,"integration-issues,positive"
+TKT-000019,CUS-00010,Problem with Performance issue: printing documents,"Still having issues with the printing documents issue 
+
+Here are the details: I was trying to printing documents when the issue occurred. Error code: ERR_SYNC Browser: Edge",Open,Medium,2026-02-02T04:29:12.058772,2026-02-02T16:31:31.825643,,Technical Issue,Lisa Anderson,20.7,,,"technical-issue,negative"
+TKT-000076,CUS-00022,Need help: Sync failed with Stripe,"Question about the Stripe issue 
+
+Here are the details: I was trying to Stripe when the issue occurred.",Closed,Medium,2026-02-02T04:30:25.058772,2026-02-03T03:25:52.217115,2026-02-02T23:08:59.772694,Integration Issues,Lisa Anderson,10.3,21.64,3.4,"integration-issues,neutral"
+TKT-000060,CUS-00013,Problem with Wondering if feature availability,"I am extremely frustrated with the feature availability issue 
+
+Here are the details: I was trying to feature availability when the issue occurred.",Resolved,Medium,2026-02-02T07:37:33.058772,2026-02-03T17:27:15.868480,2026-02-03T18:50:21.166359,General Inquiry,Jennifer Martinez,12.03,16.0,1.3,"general-inquiry,very-negative"
+TKT-000056,CUS-00013,Escalation needed: Import failed from Jira,"This is a disaster! the Jira issue 
+
+Here are the details: I was trying to Jira when the issue occurred. 
+
+We have a deadline and need this resolved quickly.",Closed,High,2026-02-02T18:01:25.058772,2026-02-03T02:55:33.112973,2026-02-03T08:08:18.689525,Integration Issues,Maria Garcia,7.52,23.08,1.5,"integration-issues,very-negative"
+TKT-000093,CUS-00013,Question about Feature request: custom reports,"Appreciate the help with the custom reports issue 
+
+Here are the details: I was trying to custom reports when the issue occurred.",Closed,Medium,2026-02-03T18:48:13.058772,2026-02-04T08:44:09.102122,2026-02-05T06:47:23.178095,Feature Request,Maria Garcia,17.22,40.03,4.3,"feature-request,positive"
+TKT-000009,CUS-00018,Need help: Update email address for admin access,"This is problematic the admin access issue 
+
+Here are the details: I was trying to admin access when the issue occurred. Account type: Admin Last successful login: 2026-02-02",Resolved,Medium,2026-02-04T06:02:51.058772,2026-02-05T00:51:33.310503,2026-02-05T08:36:56.335039,Account Management,Jennifer Martinez,8.24,15.34,2.5,"account-management,negative"
+TKT-000010,CUS-00026,Issue: Data mapping error: Stripe,"Amazing team! the Stripe issue 
+
+Here are the details: I was trying to Stripe when the issue occurred.",Open,Medium,2026-02-04T13:29:53.058772,2026-02-05T14:21:57.640463,,Integration Issues,Daniel Lewis,17.27,,,"integration-issues,very-positive"
+TKT-000040,CUS-00030,Suggestion: Bug report: saving changes,"About the saving changes issue 
+
+Here are the details: I was trying to saving changes when the issue occurred. Error code: ERR_AUTH Browser: Edge",Closed,Low,2026-02-04T15:44:05.058772,2026-02-05T03:46:08.183905,2026-02-07T18:43:24.166311,Technical Issue,Amanda White,65.25,87.43,3.5,"technical-issue,neutral"
+TKT-000021,CUS-00017,Issue: Error message: loading dashboard,"I'm very impressed! the loading dashboard issue 
+
+Here are the details: I was trying to loading dashboard when the issue occurred. Error code: ERR_NULL Browser: Safari",Closed,Medium,2026-02-05T00:36:53.058772,2026-02-06T07:35:05.373875,2026-02-06T07:01:37.464611,Technical Issue,Jessica Clark,17.8,36.69,4.6,"technical-issue,very-positive"
+TKT-000028,CUS-00008,Need help: Privacy concern about API key usage,"Regarding the API key usage issue 
+
+Here are the details: I was trying to API key usage when the issue occurred.",Open,Medium,2026-02-05T00:47:58.058772,2026-02-05T13:05:40.868764,,Security Concerns,Robert Taylor,12.47,,,"security-concerns,neutral"
+TKT-000097,CUS-00026,FYI: Can you explain pricing plans,"Regarding the pricing plans issue 
+
+Here are the details: I was trying to pricing plans when the issue occurred.",Closed,Low,2026-02-05T06:22:15.058772,2026-02-06T14:08:14.726640,2026-02-08T03:57:52.759385,General Inquiry,Amanda White,52.03,60.8,3.4,"general-inquiry,neutral"
+TKT-000078,CUS-00020,Problem with Export issue to Jira,"Good job on the Jira issue 
+
+Here are the details: I was trying to Jira when the issue occurred.",Closed,Medium,2026-02-05T07:38:54.058772,2026-02-07T07:08:08.205317,2026-02-06T06:17:38.457132,Integration Issues,Amanda White,8.72,23.78,4.4,"integration-issues,positive"
+TKT-000081,CUS-00019,Issue: Account settings question: team member,"Thank you for the team member issue 
+
+Here are the details: I was trying to team member when the issue occurred. Account type: Admin Last successful login: 2026-01-29",Closed,Medium,2026-02-05T19:08:18.058772,2026-02-06T11:24:56.439997,2026-02-06T15:59:59.748732,Account Management,Amanda White,10.42,22.43,4.1,"account-management,positive"
+TKT-000043,CUS-00013,Problem with Invoice question regarding storage upgrade,"the storage upgrade issue 
+
+Here are the details: I was trying to storage upgrade when the issue occurred. Amount in question: $499.99 Payment method: PayPal",Closed,Medium,2026-02-05T22:21:11.058772,2026-02-06T09:38:46.626759,2026-02-06T19:27:13.973518,Billing & Payments,James Wilson,18.97,34.25,3.8,"billing-&-payments,neutral"
+TKT-000098,CUS-00025,Issue: Load time too long for report generation,"Good job on the report generation issue 
+
+Here are the details: I was trying to report generation when the issue occurred.",Open,Medium,2026-02-06T04:39:35.058772,2026-02-06T12:07:18.625732,,Performance Issues,Amanda White,22.23,,,"performance-issues,positive"
+TKT-000047,CUS-00004,Suggestion: Privacy concern about suspicious emails,"Still having issues with the suspicious emails issue 
+
+Here are the details: I was trying to suspicious emails when the issue occurred.",Closed,Low,2026-02-06T05:30:20.058772,2026-02-06T10:48:51.202082,2026-02-09T03:56:27.381978,Security Concerns,James Wilson,56.91,72.67,2.3,"security-concerns,negative"
+TKT-000029,CUS-00021,Low priority: Application freezing when scheduled jobs,"I want a full refund immediately! the scheduled jobs issue 
+
+Here are the details: I was trying to scheduled jobs when the issue occurred.",Closed,Low,2026-02-06T07:13:23.058772,2026-02-06T23:03:13.770898,2026-02-08T19:29:38.084166,Performance Issues,Christopher Harris,49.48,62.81,1.4,"performance-issues,very-negative"
+TKT-000066,CUS-00027,Need help: Bug report: importing records,"the importing records issue 
+
+Here are the details: I was trying to importing records when the issue occurred. Error code: ERR_NULL Browser: Safari",Open,Medium,2026-02-06T17:43:05.058772,2026-02-08T11:45:52.738171,,Technical Issue,Sarah Johnson,18.63,,,"technical-issue,neutral"
+TKT-000057,CUS-00017,Minor issue: Would love to see API v2 support,"Regarding the API v2 support issue 
+
+Here are the details: I was trying to API v2 support when the issue occurred.",Closed,Low,2026-02-07T05:30:43.058772,2026-02-08T12:43:57.276522,2026-02-09T20:41:03.841096,Feature Request,William Lee,60.44,68.87,3.6,"feature-request,neutral"
+TKT-000092,CUS-00014,Just wondering: Privacy concern about API key usage,"This is frustrating the API key usage issue 
+
+Here are the details: I was trying to API key usage when the issue occurred.",Resolved,Low,2026-02-08T07:07:21.058772,2026-02-10T01:06:59.399861,2026-02-11T08:37:12.010443,Security Concerns,James Wilson,62.85,80.89,2.1,"security-concerns,negative"
+TKT-000063,CUS-00008,Problem with Could you add API v2 support,"Good job on the API v2 support issue 
+
+Here are the details: I was trying to API v2 support when the issue occurred.",Closed,Medium,2026-02-08T09:32:35.058772,2026-02-09T16:40:42.551698,2026-02-09T10:42:46.863081,Feature Request,Daniel Lewis,15.39,24.92,4.1,"feature-request,positive"
+TKT-000024,CUS-00020,Low priority: Application crashes when saving changes,"Question about the saving changes issue 
+
+Here are the details: I was trying to saving changes when the issue occurred. Error code: ERR_TIMEOUT Browser: Edge",Closed,Low,2026-02-08T09:40:26.058772,2026-02-09T21:52:40.963747,2026-02-10T16:15:43.147515,Technical Issue,Sarah Johnson,45.83,69.82,3.4,"technical-issue,neutral"
+TKT-000085,CUS-00008,Suggestion: Bug report: uploading files,"This is problematic the uploading files issue 
+
+Here are the details: I was trying to uploading files when the issue occurred. Error code: ERR_SYNC Browser: Firefox",Resolved,Low,2026-02-08T10:52:21.058772,2026-02-10T05:40:03.844642,2026-02-11T06:10:09.599738,Technical Issue,Emily Davis,66.08,86.66,2.3,"technical-issue,negative"
+TKT-000062,CUS-00025,Question about Performance issue: generating reports,"Well done on the generating reports issue 
+
+Here are the details: I was trying to generating reports when the issue occurred. Error code: ERR_TIMEOUT Browser: Firefox",Open,Medium,2026-02-08T16:15:12.058772,2026-02-10T04:26:04.437634,,Technical Issue,Robert Taylor,18.0,,,"technical-issue,positive"
+TKT-000074,CUS-00025,Minor issue: User management for my account,"This doesn't work properly the my account issue 
+
+Here are the details: I was trying to my account when the issue occurred. Account type: Standard Last successful login: 2026-01-30",Closed,Low,2026-02-09T05:41:24.058772,2026-02-09T20:55:21.982126,2026-02-11T20:56:23.703149,Account Management,Maria Garcia,40.61,43.76,2.3,"account-management,negative"
+TKT-000051,CUS-00021,Need help: Request for advanced filtering,"Well done on the advanced filtering issue 
+
+Here are the details: I was trying to advanced filtering when the issue occurred.",Resolved,Medium,2026-02-09T05:43:37.058772,2026-02-10T17:43:21.512359,2026-02-10T06:09:50.790273,Feature Request,David Brown,14.83,34.5,4.0,"feature-request,positive"
+TKT-000073,CUS-00012,Need help understanding best practices,"Excellent support! the best practices issue 
+
+Here are the details: I was trying to best practices when the issue occurred.",Open,Medium,2026-02-09T08:51:24.058772,2026-02-09T15:53:18.274910,,General Inquiry,Daniel Lewis,19.5,,,"general-inquiry,very-positive"
+TKT-000054,CUS-00025,Low priority: Invoice question regarding last month's subscription,"I'm disappointed with the last month's subscription issue 
+
+Here are the details: I was trying to last month's subscription when the issue occurred. Amount in question: $49.99 Payment method: PayPal",Resolved,Low,2026-02-10T00:40:09.058772,2026-02-10T16:09:53.619873,2026-02-12T08:08:41.581774,Billing & Payments,James Wilson,37.11,47.2,2.1,"billing-&-payments,negative"
+TKT-000059,CUS-00030,Need help: Would love to see bulk export feature,"the bulk export feature issue 
+
+Here are the details: I was trying to bulk export feature when the issue occurred.",Open,Medium,2026-02-10T05:24:11.058772,2026-02-10T23:55:37.614144,,Feature Request,Lisa Anderson,23.72,,,"feature-request,neutral"
+TKT-000083,CUS-00004,Just wondering: Privacy concern about API key usage,"the API key usage issue 
+
+Here are the details: I was trying to API key usage when the issue occurred.",Closed,Low,2026-02-10T07:31:26.058772,2026-02-10T13:39:27.196374,2026-02-12T11:39:22.212071,Security Concerns,Christopher Harris,45.23,59.73,3.3,"security-concerns,neutral"
+TKT-000031,CUS-00001,Problem with Sync failed with Salesforce,"Question about the Salesforce issue 
+
+Here are the details: I was trying to Salesforce when the issue occurred.",Resolved,Medium,2026-02-10T08:12:29.058772,2026-02-11T21:08:12.889721,2026-02-11T16:51:51.804956,Integration Issues,William Lee,15.87,30.58,3.3,"integration-issues,neutral"
+TKT-000035,CUS-00009,Just wondering: Integration error with loading dashboard,"This is frustrating the loading dashboard issue 
+
+Here are the details: I was trying to loading dashboard when the issue occurred. Error code: ERR_NULL Browser: Edge",Resolved,Low,2026-02-10T10:45:05.058772,2026-02-12T01:59:20.431850,2026-02-12T12:07:10.664295,Technical Issue,Maria Garcia,40.7,42.55,2.3,"technical-issue,negative"
+TKT-000037,CUS-00001,Suggestion: Feature request: calendar integration,"the calendar integration issue 
+
+Here are the details: I was trying to calendar integration when the issue occurred.",Closed,Low,2026-02-12T00:45:42.058772,2026-02-13T23:49:59.450608,2026-02-15T14:07:04.517283,Feature Request,James Wilson,69.46,80.97,3.5,"feature-request,neutral"
+TKT-000053,CUS-00025,Issue: Feature not working: uploading files,"About the uploading files issue 
+
+Here are the details: I was trying to uploading files when the issue occurred. Error code: ERR_AUTH Browser: Safari",Open,Medium,2026-02-12T06:14:22.058772,2026-02-12T21:53:11.101726,,Technical Issue,David Brown,10.29,,,"technical-issue,neutral"

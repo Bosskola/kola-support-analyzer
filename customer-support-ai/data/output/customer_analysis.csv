@@ -1,0 +1,30 @@
+customer_id,risk_level,risk_score,churn_probability,confidence,risk_factors,priority
+CUS-00001,High,0.5704393156288157,0.796330306408846,0.6599999999999999,"Slow response times (avg: 29.8h), Very high ticket frequency (9.1/month), Outstanding tickets (2)",2
+CUS-00003,High,0.4767282884615385,0.6488131397275468,0.3,Very high ticket frequency (4.3/month),2
+CUS-00004,High,0.6282512884615385,0.8612857546070333,0.36,"Negative sentiment trend (avg: -0.23), Very slow response times (avg: 51.1h), Very high ticket frequency (15.0/month)",2
+CUS-00005,High,0.5008363350202429,0.6914038603337896,0.32,Very high ticket frequency (8.6/month),2
+CUS-00006,High,0.5099640384615385,0.7067626006320656,0.3,Very high ticket frequency (60.0/month),2
+CUS-00007,High,0.47312475,0.6422166334087099,0.3,"Slow response times (avg: 37.2h), Very high ticket frequency (20.0/month)",2
+CUS-00008,High,0.6221580410104389,0.8553587370414951,1.0,"Elevated urgency (avg: 0.51), Slow response times (avg: 25.8h), Very high ticket frequency (13.0/month), Outstanding tickets (2), Escalated tickets (2)",2
+CUS-00009,Very High,0.706527,0.9207233516584332,0.3,"Highly negative sentiment (avg: -0.64), Slow response times (avg: 40.7h), High negative ticket ratio (100%)",1
+CUS-00010,High,0.6922307800269906,0.9119633212897269,0.42,"Negative sentiment trend (avg: -0.19), Very high ticket frequency (5.0/month), High negative ticket ratio (67%)",2
+CUS-00011,High,0.42166475000000003,0.5432213597950304,0.3,Very high ticket frequency (7.5/month),2
+CUS-00012,High,0.50171825,0.6929071792215546,0.3,"Slow response times (avg: 44.5h), Very high ticket frequency (3.8/month)",2
+CUS-00013,Very High,0.7089346865047234,0.9221179392958977,0.6200000000000001,"Negative sentiment trend (avg: -0.12), Very high ticket frequency (18.8/month), High negative ticket ratio (60%), Escalated tickets (1)",1
+CUS-00014,High,0.635165076923077,0.8677627414340903,0.3,"Highly negative sentiment (avg: -0.30), Very slow response times (avg: 62.9h), High negative ticket ratio (100%)",2
+CUS-00015,High,0.543460115942029,0.7590870740033838,0.52,"Slow response times (avg: 31.5h), Very high ticket frequency (10.6/month)",2
+CUS-00016,High,0.6305378072424652,0.8634567573944906,0.48,"Slow response times (avg: 30.6h), Very high ticket frequency (20.0/month), Escalated tickets (1)",2
+CUS-00017,High,0.5107586700404858,0.7080783610083733,0.3,"Slow response times (avg: 39.1h), Very high ticket frequency (30.0/month)",2
+CUS-00018,High,0.581703,0.8105555446163917,0.34,"Slow response times (avg: 27.1h), Very high ticket frequency (5.0/month)",2
+CUS-00019,High,0.47448992004048585,0.6447221662475419,0.3,"Slow response times (avg: 34.4h), Very high ticket frequency (3.5/month)",2
+CUS-00020,High,0.6652116986215539,0.8929938695376735,0.68,"Elevated urgency (avg: 0.55), Slow response times (avg: 25.9h), Very high ticket frequency (7.5/month), Escalated tickets (1)",2
+CUS-00021,High,0.5548540633285107,0.7753607297719188,0.52,"Very high ticket frequency (10.0/month), Escalated tickets (2)",2
+CUS-00022,High,0.5630893942307692,0.7866274661715764,0.4,"Slow response times (avg: 38.6h), Very high ticket frequency (8.6/month)",2
+CUS-00023,High,0.6289912142857144,0.8619914502646236,0.36,"Elevated urgency (avg: 0.66), Very high ticket frequency (20.0/month), Escalated tickets (1)",2
+CUS-00024,Medium,0.36767482692307696,0.4357075498652233,0.3,Very high ticket frequency (15.0/month),3
+CUS-00025,High,0.5602065695006748,0.7827309467118696,0.52,"Very high ticket frequency (9.0/month), Outstanding tickets (3)",2
+CUS-00026,High,0.47772713157894736,0.6506316959421271,0.3,"Slow response times (avg: 34.6h), Elevated ticket frequency (2.0/month)",2
+CUS-00027,High,0.5042552631919738,0.6972089328099673,0.3,Very high ticket frequency (4.3/month),2
+CUS-00028,Medium,0.31664207692307694,0.33919953684681975,0.3,,3
+CUS-00029,High,0.5266202884615384,0.7335994773029967,0.3,Very high ticket frequency (6.0/month),2
+CUS-00030,High,0.6309879551233156,0.8638807784939915,0.76,"Elevated urgency (avg: 0.53), Slow response times (avg: 28.3h), Very high ticket frequency (8.2/month), Outstanding tickets (2), Escalated tickets (1)",2

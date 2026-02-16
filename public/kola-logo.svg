@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <!-- Multi-stop gradient for depth -->
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded background -->
+  <rect width="48" height="48" rx="12" fill="url(#grad)" />
+
+  <!-- Stylized "K" -->
+  <text 
+    x="24" y="22"
+    font-family="Poppins, Arial, sans-serif"
+    font-size="22"
+    font-weight="700"
+    fill="white"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    style="paint-order: stroke; stroke: rgba(255,255,255,0.2); stroke-width: 1;"
+  >
+    K
+  </text>
+
+  <!-- Subtle "Kola" text -->
+  <text 
+    x="24" y="34"
+    font-family="Poppins, Arial, sans-serif"
+    font-size="11"
+    font-weight="400"
+    fill="white"
+    opacity="0.85"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >
+    Kola
+  </text>
+</svg>
